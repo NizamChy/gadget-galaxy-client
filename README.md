@@ -2,7 +2,7 @@
 
 An electronics shop: browse phones, watches and earbuds by brand, and keep a cart.
 
-**Live:** https://brand-shop-10-b5fbc.web.app
+**Live:** https://gadgetgalaxy.web.app
 **Server:** [gadget-galaxy-server](https://github.com/NizamChy/gadget-galaxy-server)
 
 React 18, TypeScript, Vite, TanStack Query, Tailwind CSS, Firebase Auth. Hosted on Firebase.

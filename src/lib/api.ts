@@ -1,6 +1,6 @@
 import { auth } from "./firebase";
 
-const API_URL = import.meta.env.VITE_API_URL || "https://brand-shop-server-six-vert.vercel.app";
+const API_URL = import.meta.env.VITE_API_URL || "https://gadget-galaxy-api.vercel.app";
 
 export class ApiError extends Error {
   constructor(
