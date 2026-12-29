@@ -36,6 +36,11 @@
       "public": "old-site",
       "redirects": [
         {
+          "source": "/",
+          "destination": "https://gadgetgalaxy.web.app/",
+          "type": 301
+        },
+        {
           "source": "/:path*",
           "destination": "https://gadgetgalaxy.web.app/:path*",
           "type": 301
